@@ -128,7 +128,7 @@ Activa la máscara de características necesaria para permitir la configuración
 
 ```bash
 echo "options amdgpu ppfeaturemask=0xfffd7fff" | sudo tee /etc/modprobe.d/amdgpu.conf
-echo 'kernel.printk = 3 3 3 3' | sudo tee /etc/sysctl.d/99-quiet-console.conf
+echo 'kernel.printk = 0 3 3 3' | sudo tee /etc/sysctl.d/99-quiet-console.conf
 ```
 
 Reinicia el equipo para cargar los nuevos parámetros.
