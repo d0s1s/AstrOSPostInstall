@@ -223,7 +223,7 @@ sudo systemctl enable disable-audit-at-shutdown.service
 
 ## Directorios de usuario en inglés
 
-El problema está relacionado con una posible corrección pendiente o ya aplicada, documentada en el [issue 55](https://code.astros-linux.org/AstrOS/AstrOS/issues/55).
+El problema está relacionado con una posible corrección ya aplicada, documentada en el [issue 55](https://code.astros-linux.org/AstrOS/AstrOS/issues/55).
 
 Para configurar los directorios en español y eliminar las carpetas inglesas:
 
