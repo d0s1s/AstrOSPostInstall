@@ -120,6 +120,12 @@ echo 'kernel.split_lock_mitigate=0' | sudo tee /etc/sysctl.d/99-splitlock.conf
 sudo sysctl --system
 ```
 
+Añade las siguientes variables a las opciones de lanzamiento de Steam:
+
+```text
+PROTON_UPSCALER_UPGRADE=1 PROTON_UPSCALER_INFO=1 PROTON_RADV=1 DXVK_CONFIG="dxvk.maxFrameRate=110" VKD3D_FRAME_RATE=110 %command%
+```
+
 > Esta configuración puede afectar a la seguridad o estabilidad del sistema.
 
 ## Overclocking de AMD GPU
